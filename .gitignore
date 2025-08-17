@@ -1,0 +1,10 @@
+# Bazel output
+bazel-*
+/bazel-bin/
+/bazel-out/
+/bazel-testlogs/
+
+# Build artifacts
+/build/
+/*.exe
+/*.log

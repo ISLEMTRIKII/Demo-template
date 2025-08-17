@@ -1,0 +1,19 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Bazel: Build",
+            "type": "shell",
+            "command": "bazel build //:demo",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "Bazel: Run",
+            "type": "shell",
+            "command": "bazel run //:demo",
+            "group": "test",
+            "problemMatcher": []
+        }
+    ]
+}
